@@ -1,0 +1,11 @@
+use SchoolLibrary1
+switched to db SchoolLibrary1
+db.Books.insert({title: "Introduction to Science",
+author: "Dr. Smith",
+available: true})
+use SchoolLibrary1
+switched to db SchoolLibrary1
+db.Books.insert({title: "Introduction to Science",
+author: "Dr. Smith",
+available: true})
+
